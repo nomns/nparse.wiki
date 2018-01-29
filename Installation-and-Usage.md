@@ -45,7 +45,7 @@
 
 ### Maps Parser
  - **Mouse Wheel** - Zooms the current map in and out.
- - **Control Key** (_HOLD_) - Shows Hand cursor.  While holding control, you can drag and drop the map.
+ - **Control Key** (_HOLD_) - Shows Hand cursor.  While holding control, you can move the map view by dragging.
  - **Right Mouse Button** - Shows Menu.
    - *Way Point* - Create or clear a temporary way point on map.
    - *Show* - Toggles visibility of items on the map.
