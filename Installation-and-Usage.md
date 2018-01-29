@@ -35,8 +35,15 @@
    - If the above steps are taken, `nParse` should automatically load maps for the zones you zone into.  The last zone you were in is also saved.  If you log over to another character or start in a zone which is not saved as the last zone, you will have to manually tell `nParse` which zone to initially load. Once you zone, it will continue to automatically load maps.
    - To manually load a map into the `Maps` window, right click on the map and choose `Load Map`.  From the dialog that pops up, choose the zone you want to load and click `OK`.
 
-## Controls for Parsers
-### Maps
+## Controls
+### General
+ - **System Tray Icon - Right Click**
+   - *Toggle nParse* - Toggles Log parsing on or off.
+   - *Select EQ Log Directory* - Sets your EQ Log Directory then toggles *nParse* off then on.
+   - *Maps* - Toggle visibility of the Maps window.
+   - *Quit* - Cleanly exit `nParse`.
+
+### Maps Parser
  - **Mouse Wheel** - Zooms the current map in and out.
  - **Control Key** (_HOLD_) - Shows Hand cursor.  While holding control, you can drag and drop the map.
  - **Right Mouse Button** - Shows Menu.
