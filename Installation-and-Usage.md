@@ -44,6 +44,7 @@
    - *Quit* - Cleanly exit `nParse`.
 
 ### Maps Parser
+ - ☰ button - Left click to toggle the ability to resize, move, minimize, or maximize window. 
  - **Mouse Wheel** - Zooms the current map in and out.
  - **Control Key** (_HOLD_) - Shows Hand cursor.  While holding control, you can move the map view by dragging.
  - **Right Mouse Button** - Shows Menu.
