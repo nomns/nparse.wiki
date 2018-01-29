@@ -7,7 +7,7 @@
 
 ## Initial Run
 1. Set Everquest Log directory location.
-   - Right click on the *nParse* icon and choose `Select EQ Logs Directory`.  Choose the `Logs` directory found within your Everquest installation directory.
+   - Start `nParse` by executing `nparse.exe`. Right click on the *nParse* icon which should be found in your System Tray and choose `Select EQ Logs Directory`.  Choose the `Logs` directory found within your Everquest installation directory.
 2. Turn on Logging within your Everquest client.
    - Temporarily: Type `/log on` within your everquest client.
    - Permanently: Close your Everquest client.  Edit `eqclient.ini` (or the `.ini` file specified by your WinEQ2 which defaults to `eqclient.ini`) which can be found in your Everquest installation directory.  Search `eqclient.ini` for `Log=` and make sure it reads `Log=TRUE`.  Save `eqclient.ini` and reload your client.
