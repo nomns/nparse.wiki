@@ -12,7 +12,7 @@
    - Temporarily: Type `/log on` within your everquest client.
    - Permanently: Close your Everquest client.  Edit `eqclient.ini` (or the `.ini` file specified by your WinEQ2 which defaults to `eqclient.ini`) which can be found in your Everquest installation directory.  Search `eqclient.ini` for `Log=` and make sure it reads `Log=TRUE`.  Save `eqclient.ini` and reload your client.
 
-      > Example snippet from my eqclient.ini file with `Log=TRUE` set:
+      > Example snippet from my `eqclient.ini` file with `Log=TRUE` set:
       > ```
       >...
       >WidthWindowed=1920
