@@ -25,7 +25,7 @@
       >```
 3. Create a Location Macro in your `Socials Page <Ctrl + O>` and place it on a *hotbar*.  To make things simple, you can bind the *hotbar* button that you placed your Location Macro in to one of the same keys you use to move in the `Options Window <Alt + O>` under the `Keys` tab.
  
-      > Example Location Macro with `Sense Header` set to your first ability on the `Abilities Page <Ctrl + A>`:
+      > Example Location Macro with `Sense Heading` set to the first ability on the `Abilities Page <Ctrl + A>`:
       > ```
       >/loc
       >/doability 1
