@@ -31,7 +31,7 @@
       >/doability 1
       >```
 
-4. Set your current Map.
+4. Set your current Map (on first run, West Freeport will be default map).
    - If the above steps are taken, `nParse` should automatically load maps for the zones you zone into.  The last zone you were in is also saved.  If you log over to another character or start in a zone which is not saved as the last zone, you will have to manually tell `nParse` which zone to initially load. Once you zone, it will continue to automatically load maps.
    - To manually load a map into the `Maps` window, right click on the map and choose `Load Map`.  From the dialog that pops up, choose the zone you want to load and click `OK`.
 
