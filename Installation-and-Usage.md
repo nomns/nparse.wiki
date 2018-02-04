@@ -55,7 +55,7 @@
 ### Spells Parser
  - ☰ button - Left click to toggle the ability to resize, move, minimize, maximize window, or hide window (clicking the `X` will just hide the window.  To show again, right click on the system tray icon and then `Maps->Toggle`. 
  - ⚙ button - Left click to toggle context menu for Spells.
-   - `Change Level (#)` - Click to change the current level of your character.
+   - _Change Level (#)_ - Click to change the current level of your character.
  - **Double-Click**:
    - *On Target Name*: Removes target and all spells associated with target.
    - *On Spell*: Removes spell from target.
