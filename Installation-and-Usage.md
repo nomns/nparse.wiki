@@ -38,8 +38,8 @@
 ## Controls
 ### General
  - **System Tray Icon - Right Click**
-   - *Toggle nParse* - Toggles Log parsing on or off.
    - *Select EQ Log Directory* - Sets your EQ Log Directory then toggles *nParse* off then on.
+   - *Spells* - Toggle visibility of the Spells window.
    - *Maps* - Toggle visibility of the Maps window.
    - *Quit* - Cleanly exit `nParse`.
 
@@ -51,3 +51,12 @@
    - *Way Point* - Create or clear a temporary way point on map.
    - *Show* - Toggles visibility of items on the map.
    - *Load Map* - Manually load a map.
+
+### Spells Parser
+ - ☰ button - Left click to toggle the ability to resize, move, minimize, maximize window, or hide window (clicking the `X` will just hide the window.  To show again, right click on the system tray icon and then `Maps->Toggle`. 
+ - ⚙ button - Left click to toggle context menu for Spells.
+   - `Change Level (#)` - Click to change the current level of your character.
+ - **Double-Click**:
+   - *On Target Name*: Removes target and all spells associated with target.
+   - *On Spell*: Removes spell from target.
+ - **Mouse Wheel** - Scrolls spell list scroll bar visible.
