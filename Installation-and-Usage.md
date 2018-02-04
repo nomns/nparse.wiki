@@ -53,6 +53,8 @@
    - *Load Map* - Manually load a map.
 
 ### Spells Parser
+It is important to note that the spell parser creates a duration based on when the spell lands.  When the server decides the spell duration ends depends on server ticks.  Due to the tick discrepancy, spells on the server will most likely end 1-6 seconds _after_ `nParse` reports it ends.  This offset can be manually specified in `nparse.config.yaml` file under `spells.seconds_offset`.  
+
  - ☰ button - Left click to toggle the ability to resize, move, minimize, maximize window, or hide window (clicking the `X` will just hide the window.  To show again, right click on the system tray icon and then `Maps->Toggle`. 
  - ⚙ button - Left click to toggle context menu for Spells.
    - _Change Level (#)_ - Click to change the current level of your character.
