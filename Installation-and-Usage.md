@@ -38,15 +38,15 @@
 ## Controls
 ### General
  - **System Tray Icon - Right Click**
-   - *Select EQ Log Directory* - Sets your EQ Log Directory then toggles *nParse* off then on.
+   - *Select EQ Log Directory* - Sets your EQ Log Directory.
    - *Spells* - Toggle visibility of the Spells window.
    - *Maps* - Toggle visibility of the Maps window.
    - *Quit* - Cleanly exit `nParse`.
 
 ### Maps Parser
  - ☰ button - Left click to toggle the ability to resize, move, minimize, maximize window, or hide window (clicking the `X` will just hide the window.  To show again, right click on the system tray icon and then `Maps->Toggle`. 
- - **Mouse Wheel** - Zooms the current map in and out.
- - **Control Key** (_HOLD_) - Shows Hand cursor.  While holding control, you can move the map view by dragging.
+ - **Mouse Wheel** - Zooms the map in and out.
+ - **Control Key** (_HOLD_) - Shows Hand cursor.  While holding control key, you can move the map view by dragging.
  - **Right Mouse Button** - Shows Menu.
    - *Way Point* - Create or clear a temporary way point on map.
    - *Show* - Toggles visibility of items on the map.
