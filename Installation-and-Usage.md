@@ -54,8 +54,8 @@
 
 ### Spells Parser
 
-There are a few things to remember due to the way in which parsers get their data:
-1. The spell parser creates a wear off time based on when the spell lands(+- 1 second).  The server creates an end time based on ticks (why you can sometimes get extra ticks on dots).  Due to this difference, `nParse`'s end time for a spell will most likely be 1 to 5 seconds before it actually wears off on the server.
+*General notes*:
+1. The spell parser creates a wear off time based on when the spell lands(+- 1 second).  It looks like on the server, the spell will wear off on the tick after it wears off.  Due to this difference, `nParse`'s spell timer will finish 0-5 seconds before the server's.
 2. Targets are tracked without knowing whether the target name is unique.  Due to this, if you are fighting 3 `a skeleton`, the buffs/debuffs will override the previous debuff on that target.
 3. Currently, the spell cast duration is not taken into account when parsing a successful cast.  This means that in an environment in which another player's cast of the spell you are currently casting lands successfully between the time in which you start casting and your spell resists/lands, `nParse` will think their successful cast will be your cast and create a timer for the target and spell that landed first.  If this happens, your cast will not register.  This will be refined in future releases.
 
