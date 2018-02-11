@@ -35,9 +35,9 @@
    - If the above steps are taken, `nParse` should automatically load maps for the zones you zone into.  The last zone you were in is also saved.  If you log over to another character or start in a zone which is not saved as the last zone, you will have to manually tell `nParse` which zone to initially load. Once you zone, it will continue to automatically load maps.
    - To manually load a map into the `Maps` window, right click on the map and choose `Load Map`.  From the dialog that pops up, choose the zone you want to load and click `OK`.
 
-## Controls
 ### General
  - **System Tray Icon - Right Click**
+   - *Check For Updates* - Opens up https://github.com/nomns/nparse/releases in your browser.
    - *Select EQ Log Directory* - Sets your EQ Log Directory.
    - *Spells* - Toggle visibility of the Spells window.
    - *Maps* - Toggle visibility of the Maps window.
@@ -53,8 +53,10 @@
  - **Mouse Wheel** - Zooms the map in and out.
  - **Control Key** (_HOLD_) - Shows Hand cursor.  While holding control key, you can move the map view by dragging.
  - **Right Mouse Button** - Shows Menu.
+   - *Spawn Point* - Create, remove, or clear all spawn points.
    - *Way Point* - Create or clear a temporary way point on map.
    - *Show* - Toggles visibility of items on the map.
+   - *Auto Follow* - Toggles auto follow tracking of player location within Maps window.
    - *Load Map* - Manually load a map.
 
 ### Spells Parser
@@ -69,6 +71,7 @@
  - ☰ button - Left click to toggle the ability to resize, move, minimize, maximize window, or hide window (clicking the `X` will just hide the window.  To show again, right click on the system tray icon and then `Spells->Toggle`. 
  - ⚙ button - Left click to toggle context menu for Spells.
    - _Change Level (#)_ - Click to change the current level of your character.
+   - _Use PvP Formulas_ - Use the secondary formulas within the spells_us.txt.  Untested.
  - **Double-Click**:
    - *On Target Name*: Removes target and all spells associated with target.
    - *On Spell*: Removes spell from target.
