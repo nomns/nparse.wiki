@@ -1,3 +1,5 @@
+updated for v0.2.2.
+
 # Installation
 1. Download latest [Release](https://github.com/nomns/nparse/releases)
 2. Unzip contents into it's own directory.
