@@ -77,4 +77,4 @@ Updated for v0.2.2.
  - **Double-Click**:
    - *On Target Name*: Removes target and all spells associated with target.
    - *On Spell*: Removes spell from target.
- - **Mouse Wheel** - Scrolls spell list scroll bar visible.
+ - **Mouse Wheel** - Scrolls spell list if scroll bar visible.
