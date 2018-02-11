@@ -1,4 +1,4 @@
-updated for v0.2.2.
+Updated for v0.2.2.
 
 # Installation
 1. Download latest [Release](https://github.com/nomns/nparse/releases)
