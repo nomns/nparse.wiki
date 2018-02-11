@@ -56,6 +56,7 @@ Updated for v0.2.2.
  - **Control Key** (_HOLD_) - Shows Hand cursor.  While holding control key, you can move the map view by dragging.
  - **Right Mouse Button** - Shows Menu.
    - *Spawn Point* - Create, remove, or clear all spawn points.
+     - Spawn Point can be reset by double clicking on it.
    - *Way Point* - Create or clear a temporary way point on map.
    - *Show* - Toggles visibility of items on the map.
    - *Auto Follow* - Toggles auto follow tracking of player location within Maps window.
