@@ -70,7 +70,8 @@ Updated for v0.2.2.
 2. Targets are tracked without knowing whether the target name is unique.  Due to this, if you are fighting 3 `a skeleton`, the buffs/debuffs will override the previous debuff on that target.
 3. Currently, the spell cast duration is not taken into account when parsing a successful cast.  This means that in an environment in which another player's cast of the spell you are currently casting lands successfully between the time in which you start casting and your spell resists/lands, `nParse` will think their successful cast will be your cast and create a timer for the target and spell that landed first.  If this happens, your cast will not register.  This will be refined in future releases.
 4. The icons used are the same format as used by the client.  If you have a different set of icons you use in your everquest client, override the spell images in the `data/spells` directory to get the spell icons you want.
-5. When you zone, your spell duration is elongated in game, but this is not currently tracked, so if you zone, your in game buff on will be elongated when the buff target zones.
+5. When a player zones or logs, the durations of buffs on said player will be elongated by zone time.  This would be easy to track for the user only, but would not work on others, so this is not kept track of.
+
  - ☰ button - Left click to toggle the ability to resize, move, minimize, maximize window, or hide window (clicking the `X` will just hide the window.  To show again, right click on the system tray icon and then `Spells->Toggle`. 
  - ⚙ button - Left click to toggle context menu for Spells.
    - _Change Level (#)_ - Click to change the current level of your character.
