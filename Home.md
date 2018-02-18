@@ -1,3 +1,7 @@
 # Nomns' Parser for Project 1999
 Provides a Map and Spell Tracking for your Project 1999 play.  Barely any setup required.
-![Screenshot](https://imgur.com/CUTOpBy)
+
+![Screenshot](https://i.imgur.com/CUTOpBy.png)
+
+1. Installation
+2. Instructions
