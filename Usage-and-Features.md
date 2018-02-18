@@ -37,7 +37,7 @@
 
 *Usage*:
  - ☷ button - Left click to toggle the ability to resize, move, minimize, maximize window, or hide window (clicking the `X` will just hide the window.  To show again, right click on the system tray icon and then `Spells`. 
- - _lvl. (#)_ - Spinbox in upper right corner of window which will dictate at which level the spell is being cast.
+ - _lvl. (#)_ - Spinbox in upper right corner of window which will dictate at which level your spells are calculated for.
  - **Double-Click**:
    - *On Target Name*: Removes target and all spells associated with target.
    - *On Spell*: Removes spell from target.
