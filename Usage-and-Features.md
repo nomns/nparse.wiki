@@ -42,3 +42,8 @@
    - *On Target Name*: Removes target and all spells associated with target.
    - *On Spell*: Removes spell from target.
  - **Mouse Wheel** - Scrolls spell list if scroll bar visible.
+
+### Feature Notes
+
+#### PvP Spell Durations
+Within the `spells_us.txt` file, there is a secondary set of duration formulas and durations.  It seems from my extremely limited testing of casting detrimental spells on myself, the duration coincides with the second duration formula for things like root, snare, slow, etc.  So I have made an option within the Settings Window to toggle this behaviour.  If it is not correct, I would love to know. 
