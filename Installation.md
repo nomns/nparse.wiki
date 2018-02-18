@@ -1,7 +1,7 @@
 ### Quick Note:
 nParse does not check for new files within your Log directory while it is running.  Due to this, if you turn on logging after you have started nParse for a character that does not have a log file created, nParse will not see it.  To rectify, restart nParse and it will re-read the Log directory and monitor the existing files.
 
-Currently changing the Log directory within nParse will require a restart to work if the currently set Log directory is valid.
+Currently changing the Log directory within nParse will require a restart to work if the nParse was opened with a valid Log setting.
 
 # Steps
 1. Download latest [Release](https://github.com/nomns/nparse/releases)
