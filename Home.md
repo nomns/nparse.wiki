@@ -4,4 +4,4 @@ Provides a Map and Spell Tracking for your Project 1999 play.  Barely any setup 
 ![Screenshot](https://i.imgur.com/CUTOpBy.png)
 
 1. [Installation](https://github.com/nomns/nparse/wiki/Installation)
-2. Instructions
+2. [Usage and Features](https://github.com/nomns/nparse/wiki/Usage-and-Features)
