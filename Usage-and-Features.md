@@ -1,6 +1,6 @@
 
 ### General
- - **System Tray Icon - Right Click**
+ - **System Tray Icon (<img src='https://i.imgur.com/cz1JcRG.png' width='20' height='20'>)- Right Click**
    - *Check For Updates* - Opens up https://github.com/nomns/nparse/releases in your browser.
    - *Select EQ Log Directory* - Sets your EQ Log Directory.
    - *Spells* - Toggle visibility of the Spells window.
