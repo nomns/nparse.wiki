@@ -6,7 +6,7 @@
    - *Spells* - Toggle visibility of the Spells window.
    - *Maps* - Toggle visibility of the Maps window.
    - *Settings* - Opens Settings Window
-   - *Quit* - Cleanly exit `nParse`.
+   - *Quit* - Cleanly exit `nParse`.  This will save your window positions.
 
 ### Maps Parser
 
