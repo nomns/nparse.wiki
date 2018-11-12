@@ -27,7 +27,7 @@
    - ✪ - Toggles visibility of points of interest.
    - ◎ - Toggles map to auto center on player when a new location is parsed.
    - Ⓩ - Toggles Z layers which should update opacity of layers near your current Z level.
-   - \# - Toggles visibility of grid lines for every in blocks of 1000.
+   - \# - Toggles visibility of grid lines blocks of 1000.
    - 🛈 - Toggles visibility of coordinates showing beside mouse when hovering over the map.
 
 ### Spells Parser
