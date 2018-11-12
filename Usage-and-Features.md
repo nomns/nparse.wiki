@@ -16,15 +16,19 @@
 *Usage*:
  - ☷ button - Left click to toggle the ability to resize, move, minimize, maximize window, or hide window (clicking the `X` will just hide the window.  To show again, right click on the system tray icon and then `Maps`. 
  - **Mouse Wheel** - Zooms the map in and out.
- - **Control Key** (_HOLD_) - Shows Hand cursor.  While holding control key, you can move the map view by dragging.
+ - **Control Key** (_HOLD_) - Shows Hand cursor.  While holding control key, you can move the map view by dragging.  You can also use the mouse wheel to zoom between layers if you currently have layers activated.
  - **Right Mouse Button** - Shows Menu.
    - *Spawn Point* - Create, remove, or clear all spawn points.
      - Spawn Point can be reset by double clicking on it.
      - List of times can be found at: [https://wiki.project1999.com/Zone_Spawn_Timers](https://wiki.project1999.com/Zone_Spawn_Timers)
    - *Way Point* - Create or clear a temporary way point on map.
-   - *Show* - Toggles visibility of items on the map.
-   - *Auto Follow* - Toggles auto follow tracking of player location within Maps window.
    - *Load Map* - Manually load a map.
+ - **Toggles** - Icons visible in the top right corner.
+   - ✪ - Toggles visibility of points of interest.
+   - ◎ - Toggles map to auto center on player when a new location is parsed.
+   - Ⓩ - Toggles Z layers which should update opacity of layers near your current Z level.
+   - \# - Toggles visibility of grid lines for every in blocks of 1000.
+   - 🛈 - Toggles visibility of coordinates showing beside mouse when hovering over the map.
 
 ### Spells Parser
 
@@ -42,6 +46,21 @@
    - *On Target Name*: Removes target and all spells associated with target.
    - *On Spell*: Removes spell from target.
  - **Mouse Wheel** - Scrolls spell list if scroll bar visible.
+ - **Toggles** - Icons visible in the top right corner.
+   - ⚡ - Toggles parsing of custom timers.
+ - **Custom Spell Timers**
+   - You can add new custom timers in the settings window under Spells then clicking the "Edit" button under general-> Custom Timers.
+     - Name: This will be what shows up as the 'spell' name in the spells window.
+     - Text: Creates a regex string based on what you type in.  * can be used to match anything.  Please note that it will try to match your text to the beginning and end of the string, so if you want to catch text within the middle of text, you will need to prepend and append your Text with *.
+       - Example: '\*corgi\*' will match 'corgi', 'I love my corgi!', and 'my corgi loves the sploots.'
+       - Example:  'corgi\*' will match 'corgi', 'corgi's are awesome', but will note match 'I love my corgi!'
+       - Example: '\*corgi' will match 'corgi', 'I love my corgi', but will not match 'I love my corgi!'
+       - You can use as many * as you like.
+     - Time: Uses the format of hh:mm:ss just like spawn timers.  If you type 33:30, it will default that to mm:ss.  Just typing in 30, will be interpreted as 30 seconds.
+   - ***General Notes***
+     - This is not fully tested.  If you run into any problems please create an [issue](https://github.com/nomns/nparse/issues) and I will try to fix it as fast as possible.  In the meantime, you can revert to the previous release.
+     - Currently defaults all icons to icon 14.
+     - Hopefully I can add more features to this in the future.
 
 ### Feature Notes
 
