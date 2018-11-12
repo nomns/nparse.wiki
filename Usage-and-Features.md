@@ -56,7 +56,7 @@
        - Example:  'corgi\*' will match 'corgi', 'corgi's are awesome', but will note match 'I love my corgi!'
        - Example: '\*corgi' will match 'corgi', 'I love my corgi', but will not match 'I love my corgi!'
        - You can use as many * as you like.
-     - Time: Uses the format of hh:mm:ss just like spawn timers.  If you type 33:30, it will default that to mm:ss.  Just typing in 30, will be interpreted as 30 seconds.
+     - Time: Uses the format of hh:mm:ss just like spawn timers.  If you type 33:30, it will default that to mm:ss.  Just typing in 30 will be interpreted as 30 seconds.
    - ***General Notes***
      - This is not fully tested.  If you run into any problems please create an [issue](https://github.com/nomns/nparse/issues) and I will try to fix it as fast as possible.  In the meantime, you can revert to the previous release.
      - Currently defaults all icons to icon 14.
