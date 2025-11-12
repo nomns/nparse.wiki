@@ -8,6 +8,12 @@
    - *Settings* - Opens Settings Window
    - *Quit* - Cleanly exit `nParse`.  This will save your window positions.
 
+Maps, Spells, and Discord overlay windows can be toggled on and off via in-game macros:
+ - `/tell toggle_maps`
+ - `/tell toggle_spells`
+ - `/tell toggle_discord`
+
+
 ### Maps Parser
 
 *General Notes*:
@@ -29,6 +35,26 @@
    - Ⓩ - Toggles Z layers which should update opacity of layers near your current Z level.
    - \# - Toggles visibility of grid lines blocks of 1000.
    - 🛈 - Toggles visibility of coordinates showing beside mouse when hovering over the map.
+
+#### Location Sharing
+You can enable this feature in the Sharing settings page, and your location will be broadcast to other users with the same `group key` (or you can share with your current Discord channel, but this requires configuring the Discord overlay). Think of it like a password for your guild or group, so only people given access can see your location. The `group key` is case sensitive.
+
+Deaths are also recorded and shared, based on your last location before you died. Remember to `/loc` often! Many find it useful to bind a `/loc` macro to a movement key.
+
+#### Custom path recording
+This newer feature is now available (though consider it "beta"). Your feedback is appreciated!
+
+To use it:
+* Right click on the map window and choose `Custom Pathing` -> `Start Recording`.
+* Provide a name for your new path. 
+* While in recording mode, every `/loc` will draw part of a new path on the map.
+* Right click and choose `Custom Pathing` -> `Stop Recording` to finish recording a path.
+
+Alternatively, you can type `/tell start_recording_PATHNAME` to begin and `/tell stop_recording` to end recording. `PATHNAME` does not support spaces, but any underscores will be replaced with spaces automatically.
+
+Custom path files are created in `data/maps/map_files/recordings/` and you can share these files with others, they just need to put them in their `recordings/` directory and ensure they are using at least this version of nParse. It's also possible to manually edit these files if you want to clean up the paths after initial recording. The format is as follows:
+Lines: `L x1, y1, z1, x2, y2, z2, R, G, B`
+Points: `P x, y, z, r, g, b, size, text` 
 
 ### Spells Parser
 
@@ -61,6 +87,10 @@
      - This is not fully tested.  If you run into any problems please create an [issue](https://github.com/nomns/nparse/issues) and I will try to fix it as fast as possible.  In the meantime, you can revert to the previous release.
      - Currently defaults all icons to icon 14.
      - Hopefully I can add more features to this in the future.
+
+### Discord Overlay
+
+Now you can see your Discord voice channel overlay as an nParse window. You may need to authorize Discord StreamKit the first time you configure the overlay. Configuration is done via the ⚙️ icon on the nParse Discord window, or from the system tray icon.
 
 ### Feature Notes
 
